@@ -19,7 +19,7 @@ def test_calculator_rejects_large_exponent():
 
 
 def test_text_statistics():
-    assert text_statistics("AI agents\nuse tools") == {"characters": 18, "words": 4, "lines": 2}
+    assert text_statistics("AI agents\nuse tools") == {"characters": 19, "words": 4, "lines": 2}
 
 
 def test_notes_are_task_scoped_and_readable():
