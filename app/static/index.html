@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>NanoGPT AI Agent Starter</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main class="container">
+<header><p class="eyebrow">EDUCATIONAL PROJECT</p><h1>NanoGPT AI Agent</h1><p class="intro">Give the agent a task. It can choose tools, inspect their results, and continue until it has an answer.</p></header>
+<section class="panel"><label for="task">Your task</label><textarea id="task" rows="4" placeholder="Example: Calculate 18 * 7, then save a note with the result."></textarea><button id="run">Run agent</button><p id="status" role="status"></p></section>
+<section id="result" class="panel hidden"><h2>Final answer</h2><div id="answer"></div><h2>Agent actions</h2><ol id="actions"></ol></section>
+<footer>Tools are executed by this local application. Notes last for one task only.</footer>
+</main><script src="/static/app.js"></script></body></html>
